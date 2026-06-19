@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100;200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    background-color: #CDD3D5;
+}
+
+header{
+    height: 15vh;
+    background-color: #220C10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.container-logo{
+    color: burlywood;
+    font-family: "Outfit", sans-serif;
+    transition: 0.3s;
+}
+
+.container-logo:hover{
+    color: #CDD3D5;
+}
+
+.social-links{
+    display: flex;
+    gap: 1rem;
+    transition: 0.3s;
+}
+
+.insta{
+    color: rgb(232, 48, 150);
+    font-size: 2rem;
+    transition: 0.3s;
+}
+
+.linkedin{
+    color: rgb(13, 0, 255);
+    font-size: 2rem;
+    transition: 0.3s;
+}
+
+.insta:hover{
+    color: rgb(220, 5, 5);
+}
+
+.linkedin:hover{
+    color: rgb(0, 182, 228);
+}
+
+.social-links a:hover{
+    transform: translateY(-3px);
+}
+
+.hero-section{
+    font-family: "space Grotesk",sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    height: 50vh;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.text1{
+    font-size: 3.5rem;
+    color: #290025;
+    font-weight: 700;
+}
+
+.text2{
+    font-size: 1.35rem;
+    color: #290025;
+    padding-bottom: 0.6rem;
+}
+
+.text3{
+    margin-top: 1rem;
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #290025;
+}
+
+.waitlist-form{
+    display: flex;
+    flex-direction: column;
+    justify-content:baseline;
+    align-items: center;
+}
+
+.email-input{
+    display: flex;
+    gap: 0.5rem;
+    font-size: 2rem;
+    padding-bottom: 0.9rem;
+    border: #220C10;
+}
+
+.input{
+    width: 20vw;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.btn{
+    font-size: 1.3rem;
+    background-color: #220C10;
+    color: #CDD3D5;
+    padding: 0.4rem;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: beige;
+    color: #220C10;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1024px){
+    .text1{
+        font-size: 2.8rem;
+        text-align: center;
+    }
+
+    .text2{
+        font-size: 1.1rem;
+        text-align: center;
+        padding: 0 1rem;
+    }
+
+    .input{
+        width: 35vw;
+    }
+}
+
+@media (max-width: 768px){
+    header{
+        height: 12vh;
+        padding: 0.8rem;
+    }
+
+    .container-logo h1{
+        font-size: 1.8rem;
+    }
+
+    .insta,
+    .linkedin{
+        font-size: 1.7rem;
+    }
+
+    .hero-section{
+        height: 45vh;
+        padding: 0 1rem;
+    }
+
+    .text1{
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+
+    .text2{
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .text3{
+        font-size: 2.2rem;
+    }
+
+    .input{
+        width: 55vw;
+    }
+}
+
+@media (max-width: 480px){
+    header{
+        height: 10vh;
+    }
+
+    .container-logo h1{
+        font-size: 1.4rem;
+    }
+
+    .social-links{
+        gap: 0.7rem;
+    }
+
+    .insta,
+    .linkedin{
+        font-size: 1.4rem;
+    }
+
+    .hero-section{
+        height: auto;
+        padding: 4rem 1rem 2rem;
+    }
+
+    .text1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .text2{
+        font-size: 0.95rem;
+        text-align: center;
+    }
+
+    .text3{
+        font-size: 2rem;
+        text-align: center;
+        margin-top: 1.5rem;
+    }
+
+    .email-input{
+        font-size: 1.5rem;
+        align-items: center;
+    }
+
+    .input{
+        width: 70vw;
+        font-size: 0.9rem;
+    }
+
+    .btn{
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+}
